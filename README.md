@@ -57,6 +57,21 @@ Generate plots:
 python plot_results.py
 ```
 
+Run the full required sequence in one command:
+
+```bash
+./run_full_training.sh
+```
+
+This runs SimCLR for 200 epochs, linear probing for 100 epochs, supervised training for 100 epochs, then generates plots.
+
+For a long local run with logs:
+
+```bash
+./run_full_training_logged.sh
+tail -f logs/full_training.log
+```
+
 ## Outputs
 
 - Checkpoints: `checkpoints/`
