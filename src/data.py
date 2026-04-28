@@ -24,7 +24,7 @@ class TwoCropTransform:
 class DataConfig:
     data_dir: str = "data"
     batch_size: int = 64
-    num_workers: int = 2
+    num_workers: int = 0
     subset: int | None = None
     pin_memory: bool = False
 

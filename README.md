@@ -73,4 +73,4 @@ python plot_results.py
 - `--knn-k 20`
 - `--knn-every 5`
 - `--checkpoint path/to/file.pt`
-
+- `--num-workers 0` is the default for local macOS stability.
